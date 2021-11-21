@@ -1,11 +1,11 @@
 ## 教程 Tutorial
 
-- [简介 Introduction](tutorial/introduction)
-- [概念 Concept](tutorial/concept)
-- [最佳实践 Best Practice](tutorial/best-practice)
-- [技巧 Skill](tutorial/skill)
-- [标识 Identification](tutorial/identification)
-- [FAQ](tutorial/faq)
+- [简介 Introduction](tutorial/introduction.md)
+- [概念 Concept](tutorial/concept.md)
+- [最佳实践 Best Practice](tutorial/best-practice.md)
+- [技巧 Skill](tutorial/skill.md)
+- [标识 Identification](tutorial/identification.md)
+- [FAQ](tutorial/faq.md)
 
 ## 产品 Product
 
