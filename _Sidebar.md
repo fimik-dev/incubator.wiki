@@ -1,7 +1,7 @@
 ## 教程 Tutorial
 
 - [简介 Introduction](tutorial/introduction)
-- [概念 Concept](tutorial/concept
+- [概念 Concept](tutorial/concept)
 - [最佳实践 Best Practice](tutorial/best-practice)
 - [技巧 Skill](tutorial/skill)
 - [标识 Identification](tutorial/identification)
