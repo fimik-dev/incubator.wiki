@@ -1,4 +1,4 @@
-# 知识 Knowledge
+知识 Knowledge
 
 - [教程 Tutorial](tutorial.md)
 - [产品 Product](product.md)
