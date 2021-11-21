@@ -1,4 +1,4 @@
-# Knowledge
+# 知识 Knowledge
 
 ## 教程 Tutorial
 
