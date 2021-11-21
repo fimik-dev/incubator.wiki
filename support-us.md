@@ -1,4 +1,4 @@
-> 支持我们 Support Us
+# 支持我们 Support Us
 
 ## 贡献想法 Idea
 
