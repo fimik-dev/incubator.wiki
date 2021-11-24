@@ -3,11 +3,11 @@
 
 ## 产品 Product
 
-- [教程 Tutorial](#)
-- [产品信息 Product Infomation](#)
+- [教程 Tutorial](tutorial/readme.md)
+- [产品信息 Product Infomation](product/readme.md)
 - [产品标准 Product Standard](https://github.com/fimik-dev/standard)
 
 ## 社区 Community
 
 - [贡献想法 Idea](https://github.com/fimik-dev/incubator/discussions/categories/ideas)
-- [参与协作 Cooperation](support-us/cooperation.md)
+- [参与协作 Cooperation](community/cooperation.md)
