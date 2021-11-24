@@ -7,7 +7,7 @@
 - [标识 Identification](tutorial/identification.md)
 - [FAQ](tutorial/faq.md)
 
-## 产品 Product
+## 产品信息 Product Information
 
 - [结构件（件） Piece](product/piece.md)
 - [标准板（板） Board](product/board.md)
@@ -17,7 +17,7 @@
 - [附件 Accessory](product/accessory.md)
 - [套件 Kit](product/kit.md)
 
-## 产品标准 Standard
+## 产品标准 Product Standard
 
 - [结构件 Piece](https://github.com/fimik-dev/standard/blob/master/doc/piece.md)
 - [标准板 Board](https://github.com/fimik-dev/standard/blob/master/doc/board.md)
