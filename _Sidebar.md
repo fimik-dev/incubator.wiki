@@ -6,6 +6,8 @@
 - [技巧 Skill](tutorial/skill.md)
 - [标识 Identification](tutorial/identification.md)
 - [FAQ](tutorial/faq.md)
+- [贡献想法 Idea](tutorial/idea.md)
+- [参与开发 Cooperation](tutorial/cooperation.md)
 
 ## 产品信息 Product Information
 
@@ -19,6 +21,7 @@
 
 ## 产品标准 Product Standard
 
+- [标识 Identification](https://github.com/fimik-dev/standard/blob/master/doc/identification.md)
 - [结构件 Piece](https://github.com/fimik-dev/standard/blob/master/doc/piece.md)
 - [标准板 Board](https://github.com/fimik-dev/standard/blob/master/doc/board.md)
 - [模块 Module](https://github.com/fimik-dev/standard/blob/master/doc/module.md)
@@ -27,7 +30,3 @@
 - [附件 Accessory](https://github.com/fimik-dev/standard/blob/master/doc/accessory.md)
 - [套件 Kit](https://github.com/fimik-dev/standard/blob/master/doc/kit.md)
 
-## 支持我们 Support Us
-
-- [贡献想法 Idea](https://github.com/fimik-dev/planning/discussions/categories/ideas)
-- [参与协作 Cooperation](support-us/cooperation.md)
