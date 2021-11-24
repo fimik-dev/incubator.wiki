@@ -1,1 +1,1 @@
-/ [About](http://fimik.com/about) / [Amazon](http://fimik.amazon.com) / [Taobao](http://fimik.taobao.com) /
+/ [About](http://fimik.com/about) / [Community](https://github.com/fimik-dev) / [Amazon](http://fimik.amazon.com) / [Taobao](http://fimik.taobao.com) /
