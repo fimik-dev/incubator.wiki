@@ -1,4 +1,5 @@
-# 知识 Knowledge
+> 这是关于 fimik 的知识  
+> This is knowledge about fimik
 
 - [教程 Tutorial](#)
 - [产品 Product](#)
