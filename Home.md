@@ -1,2 +1,2 @@
-> 这是关于 fimik 的知识  
-> This is knowledge about fimik
+> 这是关于开发的知识  
+> This is knowledge about development
